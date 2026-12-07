@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climbmode · Tiens bon, monte d’un palier.</title>
+<meta name="description" content="Résiste à tes mauvaises habitudes 10 minutes, puis 20, puis 30… Chaque réussite débloque un petit geste qui fait du bien.">
+<meta property="og:title" content="Climbmode · Tiens bon, monte d’un palier.">
+<meta property="og:description" content="Résiste à tes mauvaises habitudes 10 minutes, puis 20, puis 30… Chaque réussite débloque un petit geste qui fait du bien.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://felix-lambert.github.io/climbmode/">
+<meta name="theme-color" content="#0B0B12">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>:root{--accent:#6C5CE7;--accent-2:#4B3AC8;--accent-text:#A99CFF;--bg:#0B0B12;--bg-2:#13121D;--card:#1E1B33;--line:#2A2742;--text:#F3F2FA;--muted:#A3A1B8;--ok:#34D399;--gold:#FFD666}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-text)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em}
+.brand svg{width:40px;height:40px}
+nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:15px}
+nav a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px 0 88px}
+.eyebrow{display:inline-block;color:var(--accent-text);background:rgba(108,92,231,.14);border:1px solid rgba(108,92,231,.35);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-.03em;margin:20px 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#A99CFF,#FFD666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:20px;color:var(--muted);max-width:34em;margin:0 0 32px}
+.stores{display:flex;gap:12px;flex-wrap:wrap}
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-width:170px;padding:10px 20px;border-radius:14px;background:var(--text);color:var(--bg);text-decoration:none;font-weight:700;font-size:19px;line-height:1.15}
+.store small{font-weight:500;font-size:12px;opacity:.7}
+.store.soon{background:transparent;color:var(--text);border:1px solid var(--line)}
+.note{color:var(--muted);font-size:14px;margin-top:14px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;line-height:1.1;margin:0 0 14px}
+.sub{color:var(--muted);font-size:19px;max-width:40em;margin:0 0 48px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--bg-2);border:1px solid var(--line);border-radius:24px;padding:28px}
+.step .n{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--accent);font-weight:800;margin-bottom:18px}
+.step h3{margin:0 0 8px;font-size:21px}
+.step p{margin:0;color:var(--muted)}
+.ladder{display:flex;align-items:flex-end;gap:10px;height:220px;margin-top:8px}
+.ladder div{flex:1;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,rgba(124,108,240,.9),rgba(76,58,200,.55));display:flex;align-items:flex-start;justify-content:center;padding-top:10px;font-weight:700;font-size:14px;color:#fff}
+.ladder div.rec{background:linear-gradient(180deg,#FFD666,#E9A93B);color:#1b1404;position:relative}
+.ladder div.rec:after{content:"Record";position:absolute;top:-30px;font-size:13px;color:var(--gold)}
+.ladder div.dim{background:var(--card);color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px}
+.chip.locked{opacity:.45}
+.screens{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.phone{width:270px;height:560px;border-radius:44px;background:#050509;border:10px solid #1f1d2b;box-shadow:0 40px 80px -30px rgba(108,92,231,.45),0 0 0 1px #2c2a3c;overflow:hidden;position:relative;flex:none}
+.phone .scr{position:absolute;inset:0;padding:34px 20px 22px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.phone .cap{position:absolute;bottom:-38px;left:0;right:0;text-align:center;color:var(--muted);font-size:14px}
+.ph-wrap{display:flex;flex-direction:column;align-items:center;gap:16px}
+.ph-wrap p{color:var(--muted);font-size:15px;margin:0}
+.over{letter-spacing:.14em;font-weight:800;font-size:12px;text-transform:uppercase}
+.muted{color:var(--muted)}
+.ring{width:200px;height:200px;margin:62px 0 18px}
+.time{font-size:44px;font-weight:300;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.btn-ghost{margin-top:auto;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:13px;color:var(--muted)}
+.pill{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700}
+.badge{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:38px;background:#123425;margin:14px 0 12px}
+.card{background:var(--card);border-radius:20px;padding:16px;width:100%;margin-top:16px}
+.btn{margin-top:auto;width:100%;background:var(--accent);border-radius:14px;padding:11px;font-weight:700;font-size:14px}
+.row{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:11px 12px;width:100%;margin-top:8px;font-size:13px;text-align:left}
+.row .box{width:18px;height:18px;border-radius:6px;border:2px solid var(--accent-text);flex:none}
+.row.done{opacity:.55;text-decoration:line-through}
+.row.done .box{background:var(--ok);border-color:var(--ok)}
+.privacy{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.privacy div{background:var(--bg-2);border:1px solid var(--line);border-radius:20px;padding:24px}
+.privacy b{display:block;font-size:19px;margin-bottom:6px}
+.privacy span{color:var(--muted)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--accent-text)}
+.faq details[open] summary:after{content:"–"}
+.faq p{color:var(--muted);margin:10px 0 0}
+.cta{text-align:center}
+.cta .stores{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--muted);margin-left:18px}
+.doc{max-width:720px;padding:24px 0 80px}
+.doc h1{font-size:40px}
+.doc h2{font-size:24px;margin-top:40px}
+.doc p,.doc li{color:#D6D4E6}
+@media (max-width:860px){.hero,.split{grid-template-columns:1fr}.steps,.privacy{grid-template-columns:1fr}nav a:not(:last-child){display:none}.hero .phone{margin:0 auto}section{padding:64px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><svg role="img" aria-label="Logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs><linearGradient id="g_climbmode" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B6CF0"/><stop offset="1" stop-color="#4A3BC4"/></linearGradient></defs>
+<rect width="1024" height="1024" rx="230" fill="url(#g_climbmode)"/>
+<circle cx="512" cy="512" r="300" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="56"/>
+<path d="M512 212 A300 300 0 1 1 252 662" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round"/>
+<path d="M352 660 V590 H432 V510 H512 V430 H592 V350 H672 V660 Z" fill="#fff"/>
+<circle cx="632" cy="300" r="34" fill="#FFD166"/>
+</svg><span>Climbmode</span></a>
+    <nav><a href="#comment">Comment ça marche</a><a href="#good-habits">Good habits</a><a href="#faq">Questions</a><a href="confidentialite.html">Confidentialité</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="eyebrow">App de focus · gratuite</span>
+      <h1>Lâche ton téléphone.<br><em>Un palier à la fois.</em></h1>
+      <p class="lead">Résiste à tes mauvaises habitudes 10 minutes, puis 20, puis 30… Chaque réussite débloque un petit geste qui fait du bien. Le but : battre ton record.</p>
+      <div class="stores"><span class="store soon"><small>Bientôt sur</small>Google Play</span><span class="store soon"><small>Bientôt sur</small>App Store</span></div>
+      <p class="note">Sans compte, sans pub. Tout reste sur ton téléphone.</p>
+    </div>
+    <div class="phone" aria-label="Écran de session">
+      <div class="scr">
+        <div class="over">Focus de 30 min</div>
+        <div class="muted" style="font-size:13px">Fin à 16:27</div>
+        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="98" fill="#1E1B33"/>
+          <circle cx="100" cy="100" r="80" fill="none" stroke="#2A2742" stroke-width="10"/>
+          <circle cx="100" cy="100" r="80" fill="none" stroke="#8B7CF6" stroke-width="10" stroke-linecap="round" stroke-dasharray="503" stroke-dashoffset="150" transform="rotate(-90 100 100)"/>
+          <text x="100" y="106" text-anchor="middle" fill="#fff" font-size="40" font-weight="300" font-family="inherit">21:04</text>
+          <text x="100" y="134" text-anchor="middle" fill="#A3A1B8" font-size="10" letter-spacing="2" font-family="inherit">RESTE CONCENTRÉ</text>
+        </svg>
+        <div class="row"><span class="box"></span>💧 Boire un grand verre d’eau <span class="muted" style="margin-left:auto">−20 min</span></div>
+        <div class="row done"><span class="box"></span>🌬️ 5 respirations lentes</div>
+        <div class="btn-ghost">🚫 Voir mes bad habits</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="comment">
+  <div class="wrap">
+    <h2>Simple, honnête, efficace.</h2>
+    <p class="sub">Pas de blocage d’apps, pas de flicage. Juste toi, un minuteur et un objectif qui grandit avec toi.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Choisis tes bad habits</h3><p>Réseaux sociaux, vidéos, messages, grignotage… ou celles que tu ajoutes toi-même.</p></div>
+      <div class="step"><div class="n">2</div><h3>Tiens 10 minutes</h3><p>Un minuteur plein écran. Tu peux quitter l’app, la session continue et une notification te prévient à la fin.</p></div>
+      <div class="step"><div class="n">3</div><h3>Dis la vérité</h3><p>« J’ai tenu » : tu montes d’un palier. « J’ai craqué » : tu redescends d’un cran, sans drame.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>Chaque réussite ajoute 10 minutes.</h2>
+      <p class="sub" style="margin-bottom:0">10, 20, 30 minutes… jusqu’à 4 heures. Ton record, ta série et tes 7 derniers jours te montrent le chemin parcouru. Tu craques ? Un palier plus bas, et tu repars.</p>
+    </div>
+    <div class="ladder" aria-label="Paliers de 10 à 70 minutes">
+      <div style="height:22%">10</div><div style="height:34%">20</div><div style="height:46%">30</div><div style="height:58%">40</div><div class="rec" style="height:70%">50</div><div class="dim" style="height:82%">60</div><div class="dim" style="height:94%">70</div>
+    </div>
+  </div>
+</section>
+
+<section id="good-habits">
+  <div class="wrap split">
+    <div class="ph-wrap">
+      <div class="phone" aria-label="Écran de résultat">
+        <div class="scr">
+          <div class="badge">🏆</div>
+          <span class="pill" style="background:#123425;color:#6EE7B7">Nouveau record 🎉</span>
+          <div style="font-size:24px;font-weight:800;margin-top:10px;line-height:1.15">50 min tenues, bravo !</div>
+          <div class="muted" style="font-size:13px">Tu montes d’un palier.</div>
+          <div style="margin-top:10px"><span class="pill" style="background:#22202f;color:#A3A1B8">50 min</span> → <span class="pill" style="background:#2E2763;color:#C9C1FF">1 h</span></div>
+          <div class="card">
+            <div class="over" style="color:#A99CFF;font-size:10px">Nouveau good habit</div>
+            <div style="font-size:30px;margin:6px 0">☁️</div>
+            <div style="font-weight:800">Regarder le ciel</div>
+            <div class="muted" style="font-size:12px">1 min · Lever les yeux remet les choses en perspective.</div>
+          </div>
+          <div class="btn">Continuer</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2>Remplace une mauvaise habitude par une bonne.</h2>
+      <p class="sub">Chaque session réussie débloque un micro-geste qui fait du bien, jamais plus de 2 minutes. Fais-en un pendant ton focus : le chrono perd 20 minutes.</p>
+      <div class="chips">
+        <span class="chip">💧 Boire un grand verre d’eau</span><span class="chip">🌬️ 5 respirations lentes</span><span class="chip">🚶 Sortir prendre l’air</span><span class="chip">🤸 T’étirer</span><span class="chip">☀️ Prendre la lumière</span><span class="chip">📖 Lire une page</span><span class="chip">💌 Un mot gentil à un proche</span><span class="chip">🎵 Une chanson que tu aimes</span><span class="chip locked">🔒 + 14 à débloquer</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Tes données restent chez toi.</h2>
+    <p class="sub">Une app qui t’aide à décrocher ne devrait pas te pister.</p>
+    <div class="privacy">
+      <div><b>Pas de compte</b><span>Tu l’ouvres, tu choisis tes bad habits, c’est parti.</span></div>
+      <div><b>Pas de pub</b><span>Ni bannière, ni identifiant publicitaire, ni revente de données.</span></div>
+      <div><b>100 % sur ton téléphone</b><span>Sessions, record, habitudes : rien n’est envoyé sur un serveur. <a href="confidentialite.html">Détails</a></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Climbmode bloque-t-il mes applis ?</summary><p>Non. Climbmode mise sur l’honnêteté : à la fin, tu dis toi-même si tu as tenu. Pas d’autorisation intrusive, pas de contournement possible à chercher : c’est pour toi que tu le fais.</p></details>
+      <details><summary>Que se passe-t-il si je quitte l’app pendant une session ?</summary><p>Rien de grave : la session continue. Tu reçois une notification quand le minuteur arrive à zéro.</p></details>
+      <details><summary>Je peux choisir mes propres bad habits ?</summary><p>Oui. Des suggestions sont proposées et tu peux ajouter les tiennes, puis les modifier quand tu veux.</p></details>
+      <details><summary>C’est gratuit ?</summary><p>Oui, entièrement gratuit, sans achat intégré ni publicité.</p></details>
+      <details><summary>Mes données sont-elles sauvegardées ?</summary><p>Elles restent sur ton téléphone. Si tu désinstalles l’app, elles sont effacées.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Prêt pour ton premier palier ?</h2>
+    <p class="sub" style="margin:0 auto">Dix minutes. C’est tout ce qu’il faut pour commencer.</p>
+    <div class="stores"><span class="store soon"><small>Bientôt sur</small>Google Play</span><span class="store soon"><small>Bientôt sur</small>App Store</span></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>© 2026 Felix Lambert · Climbmode</span>
+    <span><a href="confidentialite.html">Confidentialité</a><a href="mailto:lambertfelixpro@gmail.com">Contact</a></span>
+  </footer>
+</div>
+</body>
+</html>

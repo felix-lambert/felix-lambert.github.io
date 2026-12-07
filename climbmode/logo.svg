@@ -1,0 +1,8 @@
+<svg role="img" aria-label="Logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs><linearGradient id="g_climbmode" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B6CF0"/><stop offset="1" stop-color="#4A3BC4"/></linearGradient></defs>
+<rect width="1024" height="1024" rx="230" fill="url(#g_climbmode)"/>
+<circle cx="512" cy="512" r="300" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="56"/>
+<path d="M512 212 A300 300 0 1 1 252 662" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round"/>
+<path d="M352 660 V590 H432 V510 H512 V430 H592 V350 H672 V660 Z" fill="#fff"/>
+<circle cx="632" cy="300" r="34" fill="#FFD166"/>
+</svg>
