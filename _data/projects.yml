@@ -27,6 +27,8 @@
       url: https://apps.apple.com/fr/app/emptymyfridge-recipe-by-food/id1550812530
     - label: Google Play
       url: https://play.google.com/store/apps/details?id=com.emptymyfridge
+    - label: Free web tool
+      url: https://app.emptymyfridge.com/what-can-i-cook
     - label: YouTube
       url: https://www.youtube.com/@teamemptymyfridge9101
   en:
@@ -38,6 +40,8 @@
     highlights:
       - Full product ownership, from idea and design to store releases and support
       - React Native New Architecture, Firebase Cloud Functions back end
+      - An MCP connector lets Claude and ChatGPT read and fill your fridge, then find recipes, straight from the chat
+      - "Free web tool, no account: type 2 to 4 foods from your fridge or leftovers and get the recipes that use the most of them"
   fr:
     tagline: Application anti-gaspillage alimentaire propulsée par l'IA
     text: >-
@@ -48,6 +52,8 @@
     highlights:
       - Responsabilité produit complète, de l'idée et du design aux releases sur les stores et au support
       - Nouvelle architecture React Native, back-end Firebase Cloud Functions
+      - Un connecteur MCP permet à Claude et ChatGPT de lire et remplir le frigo, puis de trouver des recettes, directement dans la conversation
+      - "Outil web gratuit, sans compte : on tape 2 à 4 aliments du frigo ou des restes et on obtient les recettes qui en utilisent le plus"
 
 - id: sport-challenge
   name: Sport Challenge
@@ -60,6 +66,8 @@
       url: https://apps.apple.com/app/sport-challenge-home-workout/id6819818056
     - label: Google Play
       url: https://play.google.com/store/apps/details?id=com.felixlambert.sportchallenge
+    - label: YouTube
+      url: https://www.youtube.com/@sportchallenge-z2q
   en:
     tagline: Thirty body-weight exercises, played as a ladder of levels
     text: >-
@@ -96,6 +104,8 @@
       url: https://apps.apple.com/app/id6822458945
     - label: Google Play
       url: https://play.google.com/store/apps/details?id=com.flavien2.koreanteacher
+    - label: YouTube
+      url: https://www.youtube.com/@topikprepapp
   en:
     tagline: Prepare the TOPIK, the Korean proficiency exam
     text: >-
@@ -119,7 +129,7 @@
       - Une seule route serveur sur EAS Hosting évalue l'oral, seul endroit où vit un secret ; tout le reste tourne sur le téléphone
 
 - id: chronarium
-  name: Chronarium
+  name: Bang to Now
   status: live
   ongoing: true
   period: 2025 – present
@@ -129,6 +139,8 @@
       url: https://apps.apple.com/app/id6822866896
     - label: Google Play
       url: https://play.google.com/store/apps/details?id=com.felixlambert.chronarium
+    - label: YouTube
+      url: https://www.youtube.com/@bangtonow
   en:
     tagline: An illustrated history of the world, from the Big Bang to today
     text: >-
@@ -136,7 +148,8 @@
       chapters, read as a journey across a map of 32 worlds named after
       the great periods (Palaeozoic, Bronze Age, Renaissance, Cold War…).
       Nothing is locked: you travel from era to era at your own pace. In
-      French with an English version on top.
+      French with an English version on top, and a YouTube channel of the
+      same name tells the story in short videos. Started as Chronarium.
     highlights:
       - Content written as TSV sources, compiled to JSON and held by blocking checkers (sources, English, summaries, places)
       - Hand-drawn SVG map and illustrations, every image credited under a free licence and served as WebP from Cloudflare R2
@@ -147,10 +160,50 @@
       chapitres, lue comme un voyage sur une carte de 32 mondes nommés
       d'après les grandes périodes (Paléozoïque, âge du Bronze, Renaissance,
       guerre froide…). Rien n'est verrouillé : on avance d'époque en époque
-      à son rythme. En français, avec une version anglaise.
+      à son rythme. En français, avec une version anglaise, et une chaîne
+      YouTube du même nom raconte l'histoire en vidéos courtes. Anciennement
+      Chronarium.
     highlights:
       - Contenu écrit en TSV, compilé en JSON et tenu par des vérificateurs bloquants (sources, anglais, résumés, lieux)
       - Carte et illustrations en SVG dessinées pour l'app, chaque image créditée sous licence libre et servie en WebP depuis Cloudflare R2
+
+- id: climbmode
+  name: Climbmode
+  status: live
+  ongoing: true
+  period: 2026 – present
+  tags: [Expo, React Native, TypeScript, EAS, expo-notifications]
+  links:
+    - label: Website
+      url: https://felix-lambert.github.io/climbmode/
+    - label: Google Play
+      url: https://play.google.com/store/apps/details?id=com.felixlambert.climbmode
+  en:
+    tagline: Quit scrolling, one level at a time
+    text: >-
+      Pick the bad habits you want to resist (social media, videos,
+      snacking…) and hold for 10 minutes, then 20, then 30. Make it and
+      the next session goes up a level; give in and you drop one. Each
+      success unlocks a small feel-good gesture, and doing one during a
+      session takes 10 minutes off the timer. No account, no ads, no
+      tracking. Live on Google Play since December 2026, App Store
+      coming next.
+    highlights:
+      - Everything stays on the phone; the session keeps running when you leave the app and a notification tells you when it ends
+      - Native builds made locally and over-the-air updates, with no server to run
+  fr:
+    tagline: Décrocher de l'écran, un niveau à la fois
+    text: >-
+      On choisit les mauvaises habitudes à tenir à distance (réseaux
+      sociaux, vidéos, grignotage…) et on tient 10 minutes, puis 20, puis
+      30. Réussi : la séance suivante monte d'un niveau ; craqué : on
+      redescend d'un cran. Chaque réussite débloque un petit geste qui fait
+      du bien, et en faire un pendant la séance retire 10 minutes au
+      chrono. Pas de compte, pas de pub, pas de pistage. Sur Google Play
+      depuis décembre 2026, l'App Store suit.
+    highlights:
+      - Tout reste sur le téléphone ; la séance continue quand on quitte l'app et une notification prévient de la fin
+      - Builds natifs faits en local et mises à jour OTA, sans serveur à faire tourner
 
 - id: moneytrail
   name: MoneyTrail
@@ -196,7 +249,7 @@
   en:
     tagline: Replay the history of the universe, one date per mission
     text: >-
-      A mobile game built from Chronarium's timeline: you start at the Big
+      A mobile game built from Bang to Now's timeline: you start at the Big
       Bang and work your way to today. Each date is a short gesture-based
       mission and a place on a map of the universe; clearing it opens the
       path to the next. Around 40 missions so far, from the four
@@ -208,7 +261,7 @@
   fr:
     tagline: Rejouer l'histoire de l'univers, une date par mission
     text: >-
-      Un jeu mobile construit sur la frise de Chronarium : on part du Big
+      Un jeu mobile construit sur la frise de Bang to Now : on part du Big
       Bang et on remonte jusqu'à aujourd'hui. Chaque date est une courte
       mission jouée au geste et un lieu sur la carte de l'univers ; la
       réussir ouvre le chemin jusqu'à la suivante. Une quarantaine de
