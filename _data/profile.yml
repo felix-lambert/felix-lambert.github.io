@@ -43,12 +43,12 @@ companies:
     fr: IoT · accès à l'eau
 tagline:
   en: >-
-    10+ years in React Native, with 7 apps shipped to the App Store and
+    10+ years in React Native, with 8 apps shipped to the App Store and
     Google Play. I build complete products: architecture, delivery
     pipeline, testing and observability. Today I work exclusively through
     AI agents, on products where AI is the core experience.
   fr: >-
-    10+ ans en React Native, avec 7 applications publiées sur l'App Store
+    10+ ans en React Native, avec 8 applications publiées sur l'App Store
     et Google Play. Je construis des produits complets : architecture,
     pipeline de livraison, tests et observabilité. Aujourd'hui je travaille
     exclusivement avec des agents IA, sur des produits où l'IA est
@@ -60,7 +60,7 @@ availability:
 summary:
   en: >-
     Mobile engineer with 10+ years in front-end and mobile development and
-    7 apps shipped to the App Store and Google Play. I build complete
+    8 apps shipped to the App Store and Google Play. I build complete
     products: architecture, delivery pipeline, testing and observability,
     from the first commit to the stores. Most recently I built Chexy's
     mobile app from scratch and took it to both stores in under a year, a
@@ -71,7 +71,7 @@ summary:
     to mobile roles, on-site or remote.
   fr: >-
     Mobile Engineer avec plus de 10 ans en développement front-end et
-    mobile, et 7 applications publiées sur l'App Store et Google Play. Je
+    mobile, et 8 applications publiées sur l'App Store et Google Play. Je
     construis des produits complets : architecture, pipeline de livraison,
     tests et observabilité, du premier commit aux stores. Récemment, j'ai
     construit de zéro l'application mobile de Chexy et l'ai publiée sur les
@@ -86,25 +86,56 @@ links:
   linkedin: https://www.linkedin.com/in/felix-lambert-6870b720a/
   github: https://github.com/felix-lambert
   malt: https://www.malt.fr/profile/felixlambert1
-# YouTube channel shown on the home page (section "YouTube").
+# YouTube channels shown on the home page (section "YouTube"), one per app.
 youtube:
-  name: EmptyMyFridge
-  url: https://www.youtube.com/@teamemptymyfridge9101
-  en:
-    title: Anti-waste cooking, in short videos
-    text: >-
-      Quick recipes built from what is already in the fridge: a few
-      ingredients you have, one dish, nothing thrown away. Shorts and
-      longer videos on cooking leftovers, using food before it goes off
-      and eating well on a budget.
-  fr:
-    title: La cuisine anti-gaspi, en vidéos courtes
-    text: >-
-      Des recettes rapides faites avec ce qu'il y a déjà dans le frigo :
-      quelques ingrédients qu'on a sous la main, un plat, rien à jeter.
-      Des Shorts et des vidéos plus longues pour cuisiner les restes,
-      utiliser les aliments avant qu'ils se perdent et bien manger sans
-      trop dépenser.
+  - name: EmptyMyFridge
+    url: https://www.youtube.com/@teamemptymyfridge9101
+    en:
+      title: Anti-waste cooking, in short videos
+      text: >-
+        Quick recipes built from what is already in the fridge: a few
+        ingredients you have, one dish, nothing thrown away.
+    fr:
+      title: La cuisine anti-gaspi, en vidéos courtes
+      text: >-
+        Des recettes rapides faites avec ce qu'il y a déjà dans le frigo :
+        quelques ingrédients sous la main, un plat, rien à jeter.
+  - name: TOPIK Prep
+    url: https://www.youtube.com/@topikprepapp
+    en:
+      title: Free TOPIK practice for Korean learners
+      text: >-
+        TOPIK 1 listening and reading practice, Korean grammar quizzes and
+        vocabulary, in the real exam format.
+    fr:
+      title: Entraînement gratuit au TOPIK
+      text: >-
+        Compréhension orale et écrite du TOPIK 1, quiz de grammaire et
+        vocabulaire coréens, au format de l'examen.
+  - name: Sport Challenge
+    url: https://www.youtube.com/@sportchallenge-z2q
+    en:
+      title: Training one step at a time
+      text: >-
+        Short, clear guides to your first push-up, your first pull-up and
+        more, at home, outdoors or at the gym.
+    fr:
+      title: S'entraîner une étape à la fois
+      text: >-
+        Des guides courts et clairs pour la première pompe, la première
+        traction et plus, à la maison, dehors ou en salle.
+  - name: Bang to Now
+    url: https://www.youtube.com/@bangtonow
+    en:
+      title: The history of the universe, simply explained
+      text: >-
+        From the Big Bang, stars and planets to life and the latest
+        discoveries in astronomy and archaeology.
+    fr:
+      title: L'histoire de l'univers, expliquée simplement
+      text: >-
+        Du Big Bang, des étoiles et des planètes jusqu'à la vie et aux
+        dernières découvertes en astronomie et en archéologie.
 cv_pdf:
   en: /download/Felix-Lambert-CV.pdf
   fr: /download/Felix-Lambert-CV.pdf
@@ -112,7 +143,7 @@ stats:
   - value: "10+"
     en: years in front-end & mobile
     fr: ans en front-end et mobile
-  - value: "7"
+  - value: "8"
     en: apps on the App Store & Google Play
     fr: apps sur l'App Store et Google Play
   - value: EN · FR
@@ -147,4 +178,4 @@ languages:
     fr: Anglais · courant, bilingue
 
 # Date shown at the bottom of the CV page and in the PDF (YYYY-MM-DD)
-cv_updated: 2026-09-17
+cv_updated: 2026-12-10
