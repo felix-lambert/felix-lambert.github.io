@@ -87,10 +87,11 @@ body_class: home
   <h2 id="youtube-title" class="section-title">{{ t.youtube }}</h2>
   <div class="channel-grid">
     {%- for yt in p.youtube %}
-    <a class="channel-link" href="{{ yt.url }}" rel="me noopener">
+    <a class="channel-link{% if yt.featured %} channel-featured{% endif %}" href="{{ yt.url }}" rel="me noopener">
       <span class="channel-head">
         <span class="channel-icon" aria-hidden="true">▶</span>
         <span class="channel-name">{{ yt.name }}</span>
+        {%- if yt.featured %}<span class="channel-badge">{{ t.youtube_featured }}</span>{% endif %}
       </span>
       <span class="channel-title">{{ yt[lang].title }}</span>
       <span class="channel-text">{{ yt[lang].text }}</span>

@@ -88,6 +88,22 @@ links:
   malt: https://www.malt.fr/profile/felixlambert1
 # YouTube channels shown on the home page (section "YouTube"), one per app.
 youtube:
+  - name: 5000 Years of Wisdom
+    url: https://www.youtube.com/@5000yearsofwisdom
+    featured: true
+    en:
+      title: History's best life advice, in order
+      text: >-
+        From Sumerian clay tablets 4,500 years ago to today, one thinker
+        per video: where their words were found, what they really advised,
+        what aged badly and what still works. Real sources and archaeology.
+    fr:
+      title: Les meilleurs conseils de vie de l'histoire, dans l'ordre
+      text: >-
+        Des tablettes sumériennes d'il y a 4 500 ans jusqu'à aujourd'hui,
+        un penseur par vidéo : où ses mots ont été retrouvés, ce qu'il
+        conseillait vraiment, ce qui a mal vieilli et ce qui marche encore.
+        Sources réelles et archéologie.
   - name: EmptyMyFridge
     url: https://www.youtube.com/@teamemptymyfridge9101
     en:

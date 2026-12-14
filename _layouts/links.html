@@ -33,10 +33,11 @@ layout: default
     <h2 id="links-youtube" class="section-title">{{ t.youtube }}</h2>
     <ul class="links-list">
       {%- for yt in p.youtube %}
-      <li class="links-item">
+      <li class="links-item{% if yt.featured %} links-featured{% endif %}">
         <div class="links-item-head">
           <span class="channel-icon" aria-hidden="true">▶</span>
           <span class="links-item-name">{{ yt.name }}</span>
+          {%- if yt.featured %}<span class="channel-badge">{{ t.youtube_featured }}</span>{% endif %}
         </div>
         <p class="links-item-text">{{ yt[lang].title }}</p>
         <p class="links-buttons"><a class="btn btn-sm" href="{{ yt.url }}" rel="me noopener">{{ t.youtube_cta }}</a></p>

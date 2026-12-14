@@ -23,6 +23,7 @@ en:
   all_projects: All projects
   youtube: YouTube
   youtube_cta: Subscribe on YouTube
+  youtube_featured: Featured
   links_apps: Apps
   links_profiles: Profiles and contact
   all_links: All my links
@@ -87,6 +88,7 @@ fr:
   all_projects: Tous les projets
   youtube: YouTube
   youtube_cta: S'abonner sur YouTube
+  youtube_featured: À la une
   links_apps: Applications
   links_profiles: Profils et contact
   all_links: Tous mes liens
