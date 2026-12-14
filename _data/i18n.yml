@@ -23,6 +23,9 @@ en:
   all_projects: All projects
   youtube: YouTube
   youtube_cta: Subscribe on YouTube
+  links_apps: Apps
+  links_profiles: Profiles and contact
+  all_links: All my links
   experience: Experience
   experience_intro: Ten years of front-end and mobile work in Paris, Québec and Toronto.
   full_cv: See the full CV
@@ -84,6 +87,14 @@ fr:
   all_projects: Tous les projets
   youtube: YouTube
   youtube_cta: S'abonner sur YouTube
+  links_apps: Applications
+  links_profiles: Profils et contact
+  all_links: Tous mes liens
+  link_labels:
+    Website: Site web
+    Free web tool: Outil web gratuit
+    Free mock tests: Examens blancs gratuits
+    Free speaking practice: Oral gratuit
   experience: Expérience
   experience_intro: Dix ans de front-end et de mobile à Paris, Québec et Toronto.
   full_cv: Voir le CV complet

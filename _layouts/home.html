@@ -27,6 +27,8 @@ body_class: home
         <li><a href="{{ p.links.github }}" rel="me noopener">GitHub</a></li>
         <li><a href="{{ p.links.malt }}" rel="me noopener">Malt</a></li>
         <li><a href="#youtube-title">YouTube</a></li>
+        {%- assign links_url = '/links/' -%}{%- if lang == 'fr' -%}{%- assign links_url = '/fr/liens/' -%}{%- endif %}
+        <li><a href="{{ links_url | relative_url }}">{{ t.all_links }}</a></li>
       </ul>
     </div>
     <figure class="hero-figure">
