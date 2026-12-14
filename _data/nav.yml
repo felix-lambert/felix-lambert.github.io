@@ -5,6 +5,8 @@ en:
     url: /projects/
   - title: CV
     url: /cv/
+  - title: Links
+    url: /links/
 fr:
   - title: Accueil
     url: /fr/
@@ -12,3 +14,5 @@ fr:
     url: /fr/projets/
   - title: CV
     url: /fr/cv/
+  - title: Liens
+    url: /fr/liens/

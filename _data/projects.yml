@@ -104,6 +104,10 @@
       url: https://apps.apple.com/app/id6822458945
     - label: Google Play
       url: https://play.google.com/store/apps/details?id=com.flavien2.koreanteacher
+    - label: Free mock tests
+      url: https://topikprep.app/topik-mock-test.html
+    - label: Free speaking practice
+      url: https://topikprep.app/topik-speaking-practice.html
     - label: YouTube
       url: https://www.youtube.com/@topikprepapp
   en:
@@ -176,6 +180,8 @@
   links:
     - label: Website
       url: https://felix-lambert.github.io/climbmode/
+    - label: App Store
+      url: https://apps.apple.com/app/climbmode-focus/id6844334063
     - label: Google Play
       url: https://play.google.com/store/apps/details?id=com.felixlambert.climbmode
   en:
@@ -186,8 +192,8 @@
       the next session goes up a level; give in and you drop one. Each
       success unlocks a small feel-good gesture, and doing one during a
       session takes 10 minutes off the timer. No account, no ads, no
-      tracking. Live on Google Play since December 2026, App Store
-      coming next.
+      tracking. Live on the App Store and Google Play since December
+      2026.
     highlights:
       - Everything stays on the phone; the session keeps running when you leave the app and a notification tells you when it ends
       - Native builds made locally and over-the-air updates, with no server to run
@@ -199,8 +205,8 @@
       30. Réussi : la séance suivante monte d'un niveau ; craqué : on
       redescend d'un cran. Chaque réussite débloque un petit geste qui fait
       du bien, et en faire un pendant la séance retire 10 minutes au
-      chrono. Pas de compte, pas de pub, pas de pistage. Sur Google Play
-      depuis décembre 2026, l'App Store suit.
+      chrono. Pas de compte, pas de pub, pas de pistage. Sur l'App Store
+      et Google Play depuis décembre 2026.
     highlights:
       - Tout reste sur le téléphone ; la séance continue quand on quitte l'app et une notification prévient de la fin
       - Builds natifs faits en local et mises à jour OTA, sans serveur à faire tourner

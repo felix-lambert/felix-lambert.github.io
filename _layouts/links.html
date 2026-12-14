@@ -1,0 +1,58 @@
+---
+layout: default
+---
+{%- comment -%} All of Felix's public links on one page: apps (stores, sites, free tools), YouTube channels, profiles, contact. Built from _data, nothing to keep in sync by hand. {%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign p = site.data.profile -%}
+{%- assign lang = page.lang -%}
+<div class="wrap links-page">
+  <header class="page-header">
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.intro }}</p>
+  </header>
+
+  <section class="section-tight" aria-labelledby="links-apps">
+    <h2 id="links-apps" class="section-title">{{ t.links_apps }}</h2>
+    <ul class="links-list">
+      {%- for pr in site.data.projects %}{% if pr.ongoing and pr.links.size > 0 %}
+      <li class="links-item">
+        <div class="links-item-head">
+          <span class="links-item-name">{{ pr.name }}</span>
+          <span class="status status-{{ pr.status }}">{{ t.status[pr.status] }}</span>
+        </div>
+        <p class="links-item-text">{{ pr[lang].tagline }}</p>
+        <p class="links-buttons">
+          {%- for l in pr.links %}<a class="btn btn-sm" href="{{ l.url }}" rel="noopener">{{ t.link_labels[l.label] | default: l.label }}</a>{% endfor -%}
+        </p>
+      </li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </section>
+
+  <section class="section-tight" aria-labelledby="links-youtube">
+    <h2 id="links-youtube" class="section-title">{{ t.youtube }}</h2>
+    <ul class="links-list">
+      {%- for yt in p.youtube %}
+      <li class="links-item">
+        <div class="links-item-head">
+          <span class="channel-icon" aria-hidden="true">▶</span>
+          <span class="links-item-name">{{ yt.name }}</span>
+        </div>
+        <p class="links-item-text">{{ yt[lang].title }}</p>
+        <p class="links-buttons"><a class="btn btn-sm" href="{{ yt.url }}" rel="me noopener">{{ t.youtube_cta }}</a></p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section class="section-tight" aria-labelledby="links-profiles">
+    <h2 id="links-profiles" class="section-title">{{ t.links_profiles }}</h2>
+    <p class="links-buttons">
+      <a class="btn" href="{{ p.links.linkedin }}" rel="me noopener">LinkedIn</a>
+      <a class="btn" href="{{ p.links.github }}" rel="me noopener">GitHub</a>
+      <a class="btn" href="{{ p.links.malt }}" rel="me noopener">Malt</a>
+      <a class="btn" href="{{ p.cv_pdf[lang] | relative_url }}" download>{{ t.hero_cta_cv }}</a>
+      <a class="btn btn-primary" href="mailto:{{ p.email }}">{{ p.email }}</a>
+    </p>
+  </section>
+</div>
